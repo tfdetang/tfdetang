@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Weikun Tang
 
-<!--
-**tfdetang/tfdetang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer based in Nanjing, China, building software since 2013 —
+TypeScript/React/Next.js and Python/FastAPI on PostgreSQL, shipped with
+Docker-based CI/CD.
 
-Here are some ideas to get you started:
+My recent work centers on LLM agents: agent testing and AIGC tooling, where
+I learned to treat evaluation as the product — baselines before claims,
+variance and cost as first-class metrics, and quality gates that stop
+regressions before users see them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also build and run my own products end to end, including
+[SendCosts](https://sendcosts.com), a structured pricing-data site for
+email-marketing tools: verified prices, exposed in a form both humans and
+agents can consume.
+
+- 🔭 Currently: AI agent tooling, MCP-style interfaces, eval-first development
+- 🛠 Stack: TypeScript · React/Next.js · Python/FastAPI · PostgreSQL · Docker
+- 🌏 Working style: async, in writing, fluent English; long-term remote
+- 📫 weikun.t@gmail.com · [X @TWeikun](https://x.com/TWeikun)
